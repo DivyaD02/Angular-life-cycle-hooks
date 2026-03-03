@@ -1,0 +1,10 @@
+<div #scrollMe style="height:200px; overflow:auto; border:1px solid gray">
+
+  <div *ngFor="let t of tasks">
+    <input type="checkbox" (change)="toggle(t)" />
+    <span [style.textDecoration]="t.done ? 'line-through' : 'none'">
+      {{t.title}}
+    </span>
+  </div>
+
+</div>
